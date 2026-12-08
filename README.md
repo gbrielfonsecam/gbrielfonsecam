@@ -1,16 +1,73 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**gbrielfonsecam/gbrielfonsecam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/data-dashboard.svg" alt="Dashboard de dados animado — Gabriel Fonseca Mangueira" width="100%"/>
 
-Here are some ideas to get you started:
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Analista+de+Dados+J%C3%BAnior;Python+%7C+SQL+%7C+Power+BI;Transformando+dados+em+decis%C3%B5es" alt="Analista de Dados Júnior — Python, SQL e Power BI"/>
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Gráfico de barras animado" width="72"/>
+
+### Olá! Eu sou o Gabriel Fonseca Mangueira 👋
+
+📍 São Paulo/SP · 🎯 Em busca de oportunidade como Trainee, Auxiliar, Assistente ou Analista de Dados Júnior
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielfonsecam/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gbrielfonsecam)
+
+</div>
+
+---
+
+## 🧑‍💻 Sobre mim
+
+Sou **analista de dados júnior em formação**, no bootcamp de **Análise de Dados da Generation Brasil** (conclusão prevista para 01/2027) e tecnólogo em **Análise e Desenvolvimento de Sistemas (ADS) pela UNINOVE** (concluído em 06/2025).
+
+Venho da área comercial e de suporte, onde trabalhei com **KPIs, CRM/ERP e relatórios** — experiência que hoje levo para a análise de dados: entender o problema do negócio, limpar e validar os dados e transformar números em dashboards e decisões. 📊
+
+- 🔭 Atualmente estudo e pratico **Python, SQL, Power BI e Excel** em projetos do bootcamp
+- 🌱 Desenvolvendo habilidades em **ETL, estatística básica, IA generativa e engenharia de prompt**
+- 🤝 Trabalho com **Scrum** e comunicação com stakeholders
+- 💬 Pergunte-me sobre meus projetos de dados aqui do GitHub
+
+## 🛠️ Ferramentas e tecnologias
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+**No dia a dia:** Python (Pandas) · SQL · Power BI · Excel/Google Sheets · ETL · limpeza e validação de dados · KPIs e dashboards · estatística básica · Git/GitHub · IA generativa · Scrum
+
+## 🚀 Projetos em destaque
+
+| Projeto | O que é | Ferramentas |
+| --- | --- | --- |
+| 📈 [**Desafio_2 — Estatística em Python**](https://github.com/gbrielfonsecam/Desafio_2) | Análise do tempo de espera em posto de saúde: **42.000 atendimentos**, mediana de **51 min**, com histogramas e boxplots | Python · Pandas · Google Colab |
+| 📋 [**Desafios Técnicos — Excel**](https://github.com/gbrielfonsecam/projeto_desafios_tecnicos_ad) | Desafio de Excel com **tabelas dinâmicas** e relatório dinâmico | Excel |
+| 🗄️ [**Laboratório 1 — SQL**](https://github.com/gbrielfonsecam/Laborat-rio-1-SQL) | Atividades de SQL no MySQL Workbench | SQL · MySQL |
+| 🗄️ [**Laboratório 2 — SQL**](https://github.com/gbrielfonsecam/Laborat-rio-2-SQL) | Consultas, agrupamentos e funções em SQL | SQL · MySQL |
+| 🧪 [**SQL — Lab final**](https://github.com/gbrielfonsecam/SQL_12_end_lab) | Exercícios de final de módulo de SQL | SQL · MySQL |
+| 🏥 [**Desafio_01**](https://github.com/gbrielfonsecam/Desafio_01) | Dados fictícios de pacientes de postos de saúde | Python · Jupyter |
+
+## 📊 Atividade no GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=gbrielfonsecam&theme=tokyonight" alt="Sequência de contribuições de Gabriel no GitHub"/>
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ Obrigado pela visita! Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/gabrielfonsecam/) 🤝
+
+</div>
