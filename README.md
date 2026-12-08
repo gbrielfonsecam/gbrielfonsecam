@@ -50,12 +50,13 @@ Venho da área comercial e de suporte, onde trabalhei com **KPIs, CRM/ERP e rela
 | Projeto | O que é | Ferramentas |
 | --- | --- | --- |
 | 🌫️ [**Qualidade do Ar — Power BI**](https://github.com/gbrielfonsecam/powerbi-qualidade-do-ar) | Dashboard dos poluentes PM2.5, NO2 e CO por região (2019–2022): região **Sul** mais crítica, tendência de piora e plano de ação | Power BI · DAX |
-| 📈 [**Desafio_2 — Estatística em Python**](https://github.com/gbrielfonsecam/Desafio_2) | Análise do tempo de espera em posto de saúde: **42.000 atendimentos**, mediana de **51 min**, com histogramas e boxplots | Python · Pandas · Google Colab |
 | 📋 [**Desafios Técnicos — Excel**](https://github.com/gbrielfonsecam/projeto_desafios_tecnicos_ad) | Desafio de Excel com **tabelas dinâmicas** e relatório dinâmico | Excel |
-| 🗄️ [**Laboratório 1 — SQL**](https://github.com/gbrielfonsecam/Laborat-rio-1-SQL) | Atividades de SQL no MySQL Workbench | SQL · MySQL |
-| 🗄️ [**Laboratório 2 — SQL**](https://github.com/gbrielfonsecam/Laborat-rio-2-SQL) | Consultas, agrupamentos e funções em SQL | SQL · MySQL |
-| 🧪 [**SQL — Lab final**](https://github.com/gbrielfonsecam/SQL_12_end_lab) | Exercícios de final de módulo de SQL | SQL · MySQL |
-| 🏥 [**Desafio_01**](https://github.com/gbrielfonsecam/Desafio_01) | Dados fictícios de pacientes de postos de saúde | Python · Jupyter |
+| 🧪 [**SQL — Lab final**](https://github.com/gbrielfonsecam/SQL_12_end_lab) | 6 exercícios de final de módulo: JOINs, GROUP BY, CASE WHEN e HAVING sobre banco de vendas | SQL · MySQL |
+| 🗄️ [**Laboratório 2 — SQL**](https://github.com/gbrielfonsecam/Laborat-rio-2-SQL) | Análise de vendas com JOIN: criação do banco e 5 consultas com agrupamentos | SQL · MySQL |
+| 🗄️ [**Laboratório 1 — SQL**](https://github.com/gbrielfonsecam/Laborat-rio-1-SQL) | Banco da rede social GenSocial: 8 consultas com COUNT, SUM, AVG e filtros | SQL · MySQL |
+| 📓 [**COLAB_AD05 — Estatística e APIs**](https://github.com/gbrielfonsecam/COLAB_AD05) | Estatística descritiva em notebook e consumo de APIs (gatos, cachorros e mensagens) | Python · Google Colab |
+| 🏥 [**Desafio_1 — Pacientes fictícios**](https://github.com/gbrielfonsecam/Desafio_1) | Geração de pacientes fictícios com Faker e envio para o Google Sheets via gspread | Python · Faker · gspread |
+| 🧮 [**Atividades — Vetores**](https://github.com/gbrielfonsecam/Atividades---Vetores) | Exercícios de vetores em Portugol (ordenação, soma e média) e notebook de APIs de imagens | Portugol · Python |
 
 ## 📊 Atividade no GitHub
 
