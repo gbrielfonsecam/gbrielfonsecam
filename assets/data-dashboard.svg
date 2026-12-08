@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Dashboard de dados animado">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#123a6d"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#1f6feb"/>
+      <stop offset="1" stop-color="#39c5cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="260" rx="18" fill="url(#bg)"/>
+  <text x="48" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">📊 Gabriel Fonseca Mangueira</text>
+  <text x="48" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#a5d6ff">Analista de Dados Júnior · Python · SQL · Power BI</text>
+  <text x="48" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#c9d1d9">Transformando dados em insights e decisões 📈</text>
+  <g>
+    <rect x="560" y="190" width="42" height="40" rx="6" fill="url(#bar)"><animate attributeName="height" values="40;95;55;40" dur="3s" repeatCount="indefinite"/><animate attributeName="y" values="190;135;175;190" dur="3s" repeatCount="indefinite"/></rect>
+    <rect x="620" y="170" width="42" height="60" rx="6" fill="#2ea043"><animate attributeName="height" values="60;120;80;60" dur="3s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="y" values="170;110;150;170" dur="3s" begin="0.3s" repeatCount="indefinite"/></rect>
+    <rect x="680" y="150" width="42" height="80" rx="6" fill="#d29922"><animate attributeName="height" values="80;140;95;80" dur="3s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="150;90;135;150" dur="3s" begin="0.6s" repeatCount="indefinite"/></rect>
+    <rect x="740" y="130" width="42" height="100" rx="6" fill="#bc8cff"><animate attributeName="height" values="100;155;115;100" dur="3s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="130;75;115;130" dur="3s" begin="0.9s" repeatCount="indefinite"/></rect>
+  </g>
+  <polyline points="575,150 640,125 700,105 760,78 825,60" fill="none" stroke="#f778ba" stroke-width="4" stroke-linecap="round" stroke-dasharray="340" stroke-dashoffset="340">
+    <animate attributeName="stroke-dashoffset" values="340;0;0;340" dur="3s" repeatCount="indefinite"/>
+  </polyline>
+  <g fill="#ffffff">
+    <circle cx="575" cy="150" r="5"><animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="105" r="5"><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="825" cy="60" r="5"><animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="1s" repeatCount="indefinite"/></circle>
+  </g>
+  <line x1="545" y1="232" x2="845" y2="232" stroke="#30363d" stroke-width="2"/>
+</svg>
