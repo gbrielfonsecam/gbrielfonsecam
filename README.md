@@ -49,6 +49,7 @@ Venho da área comercial e de suporte, onde trabalhei com **KPIs, CRM/ERP e rela
 
 | Projeto | O que é | Ferramentas |
 | --- | --- | --- |
+| 🌫️ [**Qualidade do Ar — Power BI**](https://github.com/gbrielfonsecam/powerbi-qualidade-do-ar) | Dashboard dos poluentes PM2.5, NO2 e CO por região (2019–2022): região **Sul** mais crítica, tendência de piora e plano de ação | Power BI · DAX |
 | 📈 [**Desafio_2 — Estatística em Python**](https://github.com/gbrielfonsecam/Desafio_2) | Análise do tempo de espera em posto de saúde: **42.000 atendimentos**, mediana de **51 min**, com histogramas e boxplots | Python · Pandas · Google Colab |
 | 📋 [**Desafios Técnicos — Excel**](https://github.com/gbrielfonsecam/projeto_desafios_tecnicos_ad) | Desafio de Excel com **tabelas dinâmicas** e relatório dinâmico | Excel |
 | 🗄️ [**Laboratório 1 — SQL**](https://github.com/gbrielfonsecam/Laborat-rio-1-SQL) | Atividades de SQL no MySQL Workbench | SQL · MySQL |
